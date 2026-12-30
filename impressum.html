@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05030a">
+<title>EinsDreiDrei7 Games – Impressum</title>
+<link rel="icon" href="logo.png">
+<style>
+  /* Neon-Stil wie das Studio-Logo: Schwarz, Magenta + Cyan, Platinen-Linien, abgeschrägte Ecken. Bewusst nur dunkel. */
+  :root {
+    --bg: #05030a;
+    --panel: #0c0816;
+    --fg: #e8f4ff;
+    --muted: #93a3c4;
+    --magenta: #ff2bd6;
+    --cyan: #22eeff;
+    --line: rgba(34, 238, 255, 0.22);
+    --display: "Orbitron", "Segoe UI", system-ui, sans-serif;
+    --body: "Exo 2", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(60rem 30rem at 15% -5%, rgba(255, 43, 214, 0.12), transparent 60%),
+      radial-gradient(50rem 30rem at 90% 10%, rgba(34, 238, 255, 0.10), transparent 60%),
+      var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 var(--body);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: max(20px, env(safe-area-inset-top, 0px)) max(48px, env(safe-area-inset-bottom, 0px));
+    min-height: 100vh;
+  }
+  /* feines Raster im Hintergrund */
+  body::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+    background-image:
+      linear-gradient(rgba(34, 238, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34, 238, 255, 0.035) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+
+  header { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+  .logo { width: min(100%, 34rem); height: auto; display: block; filter: drop-shadow(0 0 18px rgba(255, 43, 214, 0.25)); }
+  .kind {
+    font-family: var(--display); font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+    font-size: 0.8rem; color: var(--cyan); text-shadow: 0 0 10px rgba(34, 238, 255, 0.6);
+  }
+  .circuit { width: 100%; height: 2px; position: relative;
+    background: linear-gradient(90deg, transparent, var(--magenta) 20%, var(--cyan) 80%, transparent);
+    box-shadow: 0 0 12px rgba(255, 43, 214, 0.5); }
+
+  .lang { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  .lang a {
+    font-family: var(--display); font-weight: 600; font-size: 0.85rem; letter-spacing: 0.1em;
+    color: var(--muted); text-decoration: none; padding: 7px 16px;
+    border: 1px solid var(--line);
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+    background: rgba(12, 8, 22, 0.8);
+  }
+  .lang a:hover { color: var(--fg); border-color: var(--cyan); }
+  .lang a[aria-current="true"] { color: #05030a; background: var(--cyan); border-color: var(--cyan); box-shadow: 0 0 14px rgba(34, 238, 255, 0.6); }
+  .lang a:focus-visible { outline: 2px solid var(--magenta); outline-offset: 3px; }
+
+  article {
+    position: relative; background: rgba(12, 8, 22, 0.88);
+    padding: 30px clamp(18px, 4vw, 42px);
+    clip-path: polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px);
+    border-top: 2px solid var(--magenta); border-bottom: 2px solid var(--cyan);
+  }
+  h1 {
+    font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+    font-size: clamp(1.35rem, 4.6vw, 2rem); line-height: 1.2; margin: 0 0 6px; text-wrap: balance;
+    color: #fff; text-shadow: 0 0 8px rgba(255, 43, 214, 0.9), 0 0 22px rgba(255, 43, 214, 0.5);
+  }
+  .date { color: var(--muted); margin: 0 0 22px; font-size: 0.95rem; }
+  h2 {
+    font-family: var(--display); font-weight: 600; font-size: 0.95rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--cyan); margin: 30px 0 8px; text-wrap: balance;
+    display: flex; align-items: center; gap: 12px;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+  h3 { font-family: var(--display); font-weight: 600; font-size: 0.9rem; letter-spacing: 0.06em; margin: 0 0 4px; color: var(--magenta); }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; }
+  li::marker { color: var(--magenta); }
+  li + li { margin-top: 4px; }
+  strong { color: #fff; }
+  .summary { border-left: 3px solid var(--magenta); padding: 6px 0 6px 16px; margin: 0 0 8px; font-size: 1.08rem;
+    background: linear-gradient(90deg, rgba(255, 43, 214, 0.08), transparent 70%); }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0 0 8px; }
+  dt { color: var(--muted); font-size: 0.95rem; }
+  dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 12px; margin: 0 0 12px; }
+  .game { border: 1px solid var(--line); padding: 12px 14px; min-width: 0; background: rgba(34, 238, 255, 0.03);
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
+  .game p { margin: 0; font-size: 0.95rem; color: var(--fg); }
+  a { color: var(--cyan); overflow-wrap: anywhere; }
+  a:hover { color: var(--magenta); }
+  footer { color: var(--muted); font-size: 0.85rem; text-align: center; letter-spacing: 0.08em; font-family: var(--display); }
+  [hidden] { display: none !important; }
+  @media (max-width: 440px) { dl { grid-template-columns: 1fr; gap: 2px; } dt { margin-top: 8px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="logo" src="logo.png" alt="EinsDreiDrei7 Games" width="1000" height="371">
+    <div class="kind">Impressum</div>
+    <div class="circuit" aria-hidden="true"></div>
+  </header>
+
+  <article>
+    <h1>Impressum</h1>
+    <p class="date">Angaben gemäß § 5 DDG · gilt für diese Website, die Spiele und die Social-Media-Kanäle von EinsDreiDrei7 Games</p>
+    <dl>
+      <dt>Anbieter</dt><dd>Christian Hartmann, EinsDreiDrei7 Games (Einzelunternehmen)</dd>
+      <dt>Anschrift</dt><dd>Am Anger 17, 38448 Wolfsburg, Deutschland</dd>
+      <dt>Telefon</dt><dd><a href="tel:+491744573455">+49 174 4573455</a></dd>
+      <dt>E-Mail</dt><dd><a href="mailto:einsdreidrei7games@gmail.com">einsdreidrei7games@gmail.com</a></dd>
+    </dl>
+    <h2>Datenschutz</h2>
+    <p><a href="./">Zur Datenschutzerklärung</a></p>
+    <div lang="en">
+      <h2>Legal notice</h2>
+      <p>Provider of this website, the games and the social media channels of EinsDreiDrei7 Games: Christian Hartmann, sole proprietor. Address and contact details as above.</p>
+    </div>
+  </article>
+
+  <footer>© 2026 EinsDreiDrei7 Games</footer>
+</div>
+</body>
+</html>
